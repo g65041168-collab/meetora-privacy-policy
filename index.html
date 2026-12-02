@@ -43,12 +43,7 @@
       letter-spacing: 0.06em;
       text-transform: uppercase;
     }
-    h1 {
-      margin: 12px 0 8px;
-      font-size: 2rem;
-      line-height: 1.2;
-      color: var(--text);
-    }
+    h1 { margin: 12px 0 8px; font-size: 2rem; line-height: 1.2; }
     .meta {
       color: var(--muted);
       font-size: 0.94rem;
@@ -56,22 +51,9 @@
       margin-bottom: 28px;
       border-bottom: 1px solid var(--border);
     }
-    h2 {
-      margin-top: 28px;
-      margin-bottom: 10px;
-      font-size: 1.25rem;
-      color: var(--primary);
-    }
-    h3 {
-      margin-top: 18px;
-      margin-bottom: 6px;
-      font-size: 1.04rem;
-      color: var(--text);
-    }
-    ul {
-      padding-left: 20px;
-      margin: 8px 0 14px;
-    }
+    h2 { margin-top: 28px; margin-bottom: 10px; font-size: 1.25rem; color: var(--primary); }
+    h3 { margin-top: 18px; margin-bottom: 6px; font-size: 1.04rem; }
+    ul { padding-left: 20px; margin: 8px 0 14px; }
     li { margin-bottom: 6px; }
     .callout {
       background: var(--accent);
@@ -81,20 +63,9 @@
       margin: 14px 0;
       font-size: 0.95rem;
     }
-    code {
-      background: #f5eff1;
-      padding: 2px 6px;
-      border-radius: 6px;
-      font-size: 0.9em;
-    }
+    code { background: #f5eff1; padding: 2px 6px; border-radius: 6px; font-size: 0.9em; }
     a { color: var(--primary); }
-    footer {
-      margin-top: 36px;
-      padding-top: 18px;
-      border-top: 1px solid var(--border);
-      color: var(--muted);
-      font-size: 0.9rem;
-    }
+    footer { margin-top: 36px; padding-top: 18px; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.9rem; }
   </style>
 </head>
 <body>
@@ -110,122 +81,145 @@
     </div>
 
     <h2>1. Overview</h2>
-    <p>
-      Meetora ("we", "our", or "us") operates the <strong>Meetora</strong> mobile application, a matrimony and
-      relationship discovery platform designed for verified adults seeking marriage and lifelong partnership.
-      This Privacy Policy explains what personal data we collect, how it is used and protected, and the rights
-      you have regarding your information.
-    </p>
+    <p>Meetora (“we”, “our”, or “us”) operates the <strong>Meetora</strong> mobile application, a matrimony and relationship discovery platform designed for verified adults seeking marriage and lifelong partnership. This Privacy Policy explains what personal data we collect, how it is used and protected, and the rights you have regarding your information.</p>
 
-    <h2>2. Eligibility (18+ Adults Only)</h2>
-    <p>
-      Meetora is strictly intended for adults aged <strong>18 years or older</strong> (profiles are bounded between
-      ages 18 and 85). We do not knowingly collect personal information from anyone under 18. If you believe a
-      minor has created an account, contact us at <code>alexhardenberg59@gmail.com</code> for immediate removal.
-    </p>
+    <h2>2. Eligibility</h2>
+    <p>Meetora is strictly intended for adults aged <strong>18 years or older</strong>. We do not knowingly collect personal information from anyone under 18. If you believe a minor has created an account or submitted information, contact us immediately at <code>alexhardenberg59@gmail.com</code> so that we can investigate and delete the account and associated information when appropriate.</p>
 
     <h2>3. Information We Collect</h2>
-    <h3>A. Account &amp; Authentication Data</h3>
-    <p>When you register or sign in using <strong>Google Sign-In</strong> (via Android Credential Manager and Firebase Authentication), we collect:</p>
+
+    <h3>A. Account and Authentication Data</h3>
+    <p>When you register or sign in using Google Sign-In or another sign-in method provided in the app, Firebase Authentication may collect or process:</p>
     <ul>
       <li>Your unique Firebase user ID (<code>uid</code>)</li>
-      <li>Display name, email address, and email verification status</li>
+      <li>Name, email address, profile image URL, and email verification status</li>
+      <li>Authentication provider and sign-in timestamps</li>
+      <li>Phone number or password credentials when such sign-in methods are enabled and you choose to use them</li>
     </ul>
-    <p>
-      <em>If you also enable Phone Number/OTP or Email &amp; Password sign-in in your Firebase project, Firebase Authentication processes those phone or email credentials directly.</em>
-    </p>
 
-    <h3>B. Matrimony Profile &amp; Biodata (Discoverable to Authenticated Members)</h3>
+    <h3>B. Matrimony Profile and Biodata</h3>
+    <p>With your consent and as you choose to provide it, we may collect profile details including:</p>
     <ul>
-      <li><strong>Identity &amp; Location:</strong> Full name, age, gender, partner preference, city, and country</li>
-      <li><strong>Career &amp; Bio:</strong> Profession, education, short biography, and optional profile photo URL/URI</li>
-      <li><strong>Cultural &amp; Lifestyle Details:</strong> Religion/culture, mother tongue, marital status, family values, diet, smoking/drinking habits, marriage timeline, core values, and hobbies</li>
-      <li><strong>Trust Signals:</strong> Verification tier (Basic, Verified+, Guardian Gold), trust score, and completion status</li>
+      <li><strong>Identity and location:</strong> Full name, age, gender, city, country, and partner preference</li>
+      <li><strong>Career and biography:</strong> Profession, education, short biography, and optional profile photo</li>
+      <li><strong>Cultural and lifestyle details:</strong> Religion or culture, mother tongue, marital status, family values, diet, smoking or drinking habits, marriage timeline, core values, interests, and hobbies</li>
+      <li><strong>Trust signals:</strong> Verification tier, trust score, and profile completion status</li>
     </ul>
-    <div class="callout">
-      <strong>Visibility Control:</strong> Only profiles marked complete are discoverable to other <strong>signed-in</strong> Meetora users. Unauthenticated visitors cannot browse member profiles.
-    </div>
+    <div class="callout"><strong>Visibility control:</strong> Profile information you mark as public is visible only to authenticated Meetora members for the purpose of discovering compatible matches. Public profile fields may differ from private account details.</div>
 
-    <h3>C. Private Security &amp; Verification Vault (Strictly Owner-Only)</h3>
+    <h3>C. Private Security and Verification Information</h3>
     <ul>
       <li>Contact email address and optional phone number</li>
-      <li>Government ID type and <strong>only the last 4 digits</strong> of the ID reference (full government ID numbers and document scans are not collected or stored)</li>
-      <li>Verification status indicators (ID check, selfie check, and safety charter pledge)</li>
-      <li>Optional family/guardian reference name and relationship</li>
-      <li>Privacy toggles (hiding last name on discovery cards and requiring verified-only matches)</li>
+      <li>Government ID type and only the last 4 digits of the ID reference; we do not request or store full ID numbers or document scans</li>
+      <li>Identity, selfie, and safety charter verification statuses</li>
+      <li>Optional family or guardian reference name and relationship</li>
+      <li>Privacy settings, such as hiding your last name or requiring verified matches</li>
     </ul>
 
-    <h3>D. Partner Preferences &amp; Private Shortlist (Strictly Owner-Only)</h3>
+    <h3>D. Match Preferences and Shortlist</h3>
     <ul>
-      <li>Age range, preferred cities, timeline, family values, diet preference, and verified-only filters</li>
-      <li>Custom compatibility algorithm weights (Values, Lifestyle, Intent, Background, and Trust)</li>
-      <li>Private shortlist bookmarks and personal notes</li>
+      <li>Preferred age range, cities, timeline, family values, diet, and verification requirements</li>
+      <li>Your custom compatibility weightings for values, lifestyle, intent, background, and trust</li>
+      <li>Private shortlisted profiles and personal notes</li>
     </ul>
 
-    <h3>E. Interests &amp; Private Match Messaging</h3>
+    <h3>E. Interests and Communications</h3>
     <ul>
-      <li><strong>Interests:</strong> Sender and recipient metadata, compatibility score, introductory message, and status (<code>pending</code>, <code>accepted</code>, <code>declined</code>, <code>withdrawn</code>), restricted strictly to the two participants.</li>
-      <li><strong>Match Chat:</strong> Unlocked only after mutual acceptance and accessible exclusively to the matched pair.</li>
+      <li>Interest sender and recipient information, compatibility score, introductory message, and status</li>
+      <li>Messages and chat metadata exchanged after mutual interest acceptance</li>
+      <li>Reports, safety complaints, and communications with support</li>
     </ul>
 
-    <h3>F. Device Permissions &amp; Photo Selection</h3>
+    <h3>F. Device, Network, and App Information</h3>
     <ul>
-      <li>Uses <code>INTERNET</code> and <code>ACCESS_NETWORK_STATE</code> solely for secure cloud connectivity.</li>
-      <li>Uses the zero-permission <strong>Android Photo Picker</strong> (<code>PickVisualMedia</code>) for profile photo selection—no broad storage permissions are requested.</li>
-      <li>Does not access background GPS location, device contacts, microphone, or third-party ad networks.</li>
+      <li>Internet and network connectivity status needed to operate the app</li>
+      <li>Firebase-generated identifiers and technical information required for authentication and security</li>
+      <li>Crash or diagnostic information if you use a supported operating-system reporting feature</li>
     </ul>
+    <p>Meetora uses the Android Photo Picker for profile photos and does not request broad storage access. The app does not require background GPS access or access to your contacts or microphone.</p>
 
-    <h2>4. How We Use Your Information</h2>
+    <h2>4. How We Use Information</h2>
+    <p>We use personal information only for legitimate app and safety purposes, including to:</p>
     <ul>
-      <li>Authenticate accounts and protect session integrity.</li>
-      <li>Compute transparent compatibility scores and rank discoverable profiles.</li>
-      <li>Display verification badges and trust scores to promote safe, authentic matchmaking.</li>
-      <li>Deliver matrimonial interest requests and private messaging between matched members.</li>
+      <li>Create and authenticate accounts and maintain session security</li>
+      <li>Provide matchmaking features and calculate compatibility scores</li>
+      <li>Display verification badges, trust indicators, and discoverable profile information</li>
+      <li>Facilitate interest requests and private chats between mutually matched users</li>
+      <li>Prevent fraud, abuse, harassment, impersonation, and violations of our terms</li>
+      <li>Respond to support requests, deletion requests, and legal obligations</li>
+      <li>Diagnose technical problems and maintain the app's availability and security</li>
     </ul>
-    <p><strong>We never sell your personal data or show third-party behavioral ads.</strong></p>
 
-    <h2>5. Third-Party Services &amp; Sharing</h2>
-    <p>
-      Meetora uses <strong>Google Firebase</strong> (Firebase Authentication and Google Cloud Firestore) to securely
-      authenticate users and store application data under Google's security infrastructure. See
-      <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google's Privacy Policy</a>
-      and <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase Privacy &amp; Security</a>.
-    </p>
-    <p>
-      Your Private Security Vault, Matching Preferences, and Private Shortlist are isolated by server-side security rules
-      and are never visible to other members.
-    </p>
+    <h2>5. Legal Grounds for Processing</h2>
+    <p>Where applicable law requires us to identify a legal basis, we rely on one or more of the following: your consent; performance of a contract to provide the app and matchmaking services; compliance with legal obligations; and our legitimate interests in operating, protecting, and improving Meetora. We do not use personal data for third-party behavioral advertising.</p>
 
-    <h2>6. Data Security</h2>
+    <h2>6. Sharing and Disclosure</h2>
+    <p>We do not sell personal information. We may share information only in these circumstances:</p>
     <ul>
-      <li><strong>Encryption:</strong> Data is encrypted in transit (HTTPS/TLS) and at rest by Google Cloud Firestore.</li>
-      <li><strong>Zero-Trust Security Rules:</strong> Server-side rules enforce strict authentication, owner-only write checks, field validation, and participant-only access for interests and chat.</li>
+      <li><strong>With other users:</strong> information you choose to make public in your profile or send in accepted-match chats</li>
+      <li><strong>With service providers:</strong> Google Firebase and Google Cloud services process data to provide authentication, database, security, and infrastructure functions</li>
+      <li><strong>For safety:</strong> limited information may be reviewed or disclosed to respond to reports, fraud investigations, or threats</li>
+      <li><strong>For legal reasons:</strong> information may be disclosed if reasonably required to comply with law, valid legal process, or a governmental request</li>
+      <li><strong>With your consent:</strong> we may share information for another purpose disclosed to you and with your consent</li>
+    </ul>
+    <p>Private verification details, match preferences, shortlists, and notes are not displayed in member discovery and are protected by account owner and participant access controls.</p>
+
+    <h2>7. Third-Party Services</h2>
+    <p>Meetora uses <strong>Google Firebase Authentication</strong> and <strong>Google Cloud Firestore</strong>. These providers may process account identifiers, profile data, messages, and technical records under Google's security infrastructure.</p>
+    <ul>
+      <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a></li>
+      <li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase Privacy and Security</a></li>
     </ul>
 
-    <h2>7. Retention &amp; Account Deletion</h2>
-    <p>
-      Data is retained while your account remains active. You can update your profile, privacy preferences, or shortlist
-      inside the app at any time. To request permanent deletion of your account and all associated Firestore records,
-      email <code>alexhardenberg59@gmail.com</code> from your registered email address with the subject
-      <strong>"Meetora Account Deletion Request"</strong>. Verified requests are processed within 30 days.
-    </p>
+    <h2>8. Data Storage and Security</h2>
+    <ul>
+      <li>Data is encrypted in transit using HTTPS/TLS and at rest using Google Cloud infrastructure protections.</li>
+      <li>Authentication, owner-only checks, field validation, and participant-only access rules are used to restrict data access.</li>
+      <li>Access is intended to be limited to authorized services and legitimate support needs.</li>
+      <li>Although we use reasonable safeguards, no internet or electronic storage system can guarantee absolute security.</li>
+    </ul>
 
-    <h2>8. Your Privacy Rights</h2>
-    <p>
-      Depending on your region, you may have rights to access, correct, export, or delete your personal data, or withdraw
-      consent. Contact <code>alexhardenberg59@gmail.com</code> to submit any privacy request.
-    </p>
+    <h2>9. Retention</h2>
+    <p>We retain data while your account is active or as needed to provide the app, prevent abuse, resolve disputes, comply with legal obligations, and enforce agreements. Profile, verification, match, message, and support data may be deleted when no longer needed. Firebase backups or logs may remain temporarily according to provider retention processes.</p>
 
-    <h2>9. Changes to This Policy</h2>
-    <p>
-      We may update this Privacy Policy periodically. Any updates will appear on this page with an updated
-      "Last Updated" date.
-    </p>
+    <h2>10. Account Deletion and Data Requests</h2>
+    <p>You may update profile and privacy settings in the app. To request permanent deletion of your account or associated records, email <code>alexhardenberg59@gmail.com</code> from your registered email address with the subject <strong>“Meetora Account Deletion Request”</strong>. Include the account name or registered email and avoid including passwords or full identity documents.</p>
+    <p>After identity verification, deletion requests are ordinarily completed within <strong>30 days</strong>, subject to legally required retention or backup recovery periods.</p>
 
-    <footer>
-      <strong>Contact:</strong> <code>Gaurav Kumar</code> &middot;
-      <code>alexhardenberg59@gmail.com</code> &middot;
-    </footer>
+    <h2>11. Your Rights and Choices</h2>
+    <p>Depending on your location, you may have rights to access, obtain a copy of, correct, export, restrict, object to, or delete your personal data. You may also withdraw consent where processing is based on consent and lodge a complaint with a relevant data protection authority.</p>
+    <ul>
+      <li>Review or edit your profile and private preferences in the app</li>
+      <li>Hide or remove optional profile details where the app provides that control</li>
+      <li>Request a copy or correction of data not editable in the app</li>
+      <li>Request deletion or restriction of processing</li>
+      <li>Report privacy, safety, or security concerns to our contact email</li>
+    </ul>
+
+    <h2>12. Regional Privacy Notices</h2>
+    <h3>India</h3>
+    <p>We process personal information in accordance with applicable Indian digital personal data protection and consumer protection laws. You may ask to access or correct certain personal data and may complain if you believe a privacy obligation has been violated.</p>
+
+    <h3>European Economic Area and United Kingdom</h3>
+    <p>If applicable, you may have rights under the GDPR or UK GDPR, including access, rectification, erasure, restriction, portability, objection, and withdrawal of consent. You may also submit a complaint to your national or UK supervisory authority.</p>
+
+    <h3>California and United States</h3>
+    <p>Residents of states with applicable consumer privacy laws may have rights to know, access, correct, delete, or limit use of certain personal information. We do not sell or share personal information for cross-context behavioral advertising.</p>
+
+    <h2>13. Consent and Profile Responsibility</h2>
+    <p>By providing data or information about another person, such as a guardian reference, you confirm that you have permission to do so. Please do not upload sensitive identity documents or information that is not necessary for using Meetora.</p>
+
+    <h2>14. Reporting Abuse or Privacy Violations</h2>
+    <p>To report harassment, impersonation, suspected underage use, unauthorized sharing of profile information, or a security issue, email <code>alexhardenberg59@gmail.com</code>. Please include the relevant profile name or account identifier, the date and type of concern, and enough information for us to investigate. Do not send passwords or full identity documents.</p>
+
+    <h2>15. Changes to This Privacy Policy</h2>
+    <p>We may update this Privacy Policy when our data practices or legal requirements change. We will publish the revised policy on this page and update the “Last Updated” date. For material changes, we may provide additional notice through the app or website where appropriate.</p>
+
+    <h2>16. Contact Us</h2>
+    <p>If you have questions or privacy requests, contact:</p>
+    <p><strong>Gaurav Kumar</strong><br />Email: <code>alexhardenberg59@gmail.com</code></p>
+
+    <footer><strong>Meetora Matrimony</strong> &middot; Privacy Policy &middot; Effective December 2, 2026</footer>
   </main>
 </body>
 </html>
